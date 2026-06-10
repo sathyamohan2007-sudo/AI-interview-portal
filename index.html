@@ -1,0 +1,111 @@
+<!DOCTYPe html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Interview Preparation Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>AI Interview Preparation Portal</h1>
+
+        <!-- Dark Mode Toggle -->
+        <div class="toggle-container">
+            <label class="switch">
+                <input type="checkbox" id="darkModeToggle">
+                <span class="slider"></span>
+            </label>
+            <span>Dark Mode</span>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section class="card home-section">
+        <h2>Welcome</h2>
+        <p>
+            Prepare for your interviews with AI-generated questions,
+            answer evaluation, score tracking, and performance analytics.
+        </p>
+
+        <!-- Job Role Selection -->
+        <select id="jobRole">
+            <option value="">Select Job Role</option>
+            <option value="Software Engineer">Software Engineer</option>
+            <option value="Data Analyst">Data Analyst</option>
+            <option value="AI Engineer">AI Engineer</option>
+            <option value="Web Developer">Web Developer</option>
+        </select>
+
+        <button id="startInterview">Start Interview</button>
+    </section>
+
+    <!-- Interview Section -->
+    <section class="card hidden" id="interviewSection">
+
+        <div class="top-bar">
+            <div>
+                <strong>Question Timer:</strong>
+                <span id="timer">60</span>s
+            </div>
+
+            <div>
+                <strong>Question:</strong>
+                <span id="questionCount">1</span>/10
+            </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <!-- Question -->
+        <h3 id="questionText"></h3>
+
+        <!-- Answer Input -->
+        <textarea
+            id="answerInput"
+            placeholder="Type your answer here..."
+        ></textarea>
+
+        <button id="nextBtn">Next Question</button>
+    </section>
+
+    <!-- Feedback Section -->
+    <section class="card hidden" id="feedbackSection">
+        <h2>AI Feedback</h2>
+
+        <div id="feedbackContent"></div>
+
+        <button onclick="location.reload()">
+            Start New Interview
+        </button>
+    </section>
+
+    <!-- Dashboard -->
+    <section class="card dashboard">
+        <h2>Dashboard</h2>
+
+        <div class="stats">
+            <div class="stat-card">
+                <h3 id="totalInterviews">0</h3>
+                <p>Total Interviews</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="averageScore">0</h3>
+                <p>Average Score</p>
+            </div>
+        </div>
+
+        <h3>Recent Interview History</h3>
+        <ul id="historyList"></ul>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
