@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* =========================
    GLOBAL STYLES
 ========================= */
@@ -241,4 +242,249 @@ input:checked + .slider::before{
     .stats{
         flex-direction:column;
     }
+=======
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+    padding:20px;
+    transition:0.3s;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+header h1{
+    color:#2563eb;
+}
+
+/* =========================
+   CARD DESIGN
+========================= */
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom:25px;
+}
+
+.hidden{
+    display:none;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    margin-top:15px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #ccc;
+    margin-top:15px;
+}
+
+textarea{
+    min-height:150px;
+    resize:none;
+}
+
+/* =========================
+   PROGRESS BAR
+========================= */
+
+.progress-container{
+    width:100%;
+    height:12px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+    margin:15px 0;
+}
+
+.progress-bar{
+    height:100%;
+    width:0%;
+    background:#22c55e;
+    transition:0.3s;
+}
+
+/* =========================
+   TOP BAR
+========================= */
+
+.top-bar{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:15px;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.stats{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-bottom:20px;
+}
+
+.stat-card{
+    flex:1;
+    min-width:180px;
+    text-align:center;
+    background:#eef4ff;
+    padding:20px;
+    border-radius:12px;
+}
+
+.stat-card h3{
+    color:#2563eb;
+    font-size:2rem;
+}
+
+#historyList{
+    list-style:none;
+}
+
+#historyList li{
+    background:#f5f5f5;
+    padding:10px;
+    margin-top:10px;
+    border-radius:8px;
+}
+
+/* =========================
+   DARK MODE
+========================= */
+
+.dark-mode{
+    background:#121212;
+    color:white;
+}
+
+.dark-mode .card{
+    background:#1f1f1f;
+    color:white;
+}
+
+.dark-mode textarea,
+.dark-mode select{
+    background:#2b2b2b;
+    color:white;
+    border:1px solid #555;
+}
+
+.dark-mode .stat-card{
+    background:#2a2a2a;
+}
+
+.dark-mode #historyList li{
+    background:#2f2f2f;
+}
+
+/* =========================
+   TOGGLE SWITCH
+========================= */
+
+.switch{
+    position:relative;
+    display:inline-block;
+    width:50px;
+    height:25px;
+}
+
+.switch input{
+    opacity:0;
+}
+
+.slider{
+    position:absolute;
+    cursor:pointer;
+    inset:0;
+    background:#ccc;
+    border-radius:30px;
+}
+
+.slider::before{
+    content:"";
+    position:absolute;
+    width:18px;
+    height:18px;
+    left:4px;
+    bottom:3px;
+    background:white;
+    border-radius:50%;
+    transition:0.3s;
+}
+
+input:checked + .slider{
+    background:#2563eb;
+}
+
+input:checked + .slider::before{
+    transform:translateX(24px);
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .top-bar{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .stats{
+        flex-direction:column;
+    }
+>>>>>>> a0358a709eabbe1305a953d9f259574aaccd18f5
 }
